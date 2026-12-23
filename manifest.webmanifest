@@ -1,0 +1,15 @@
+{
+  "name": "YouTubeConverters Audio Lab",
+  "short_name": "YouTubeConverters Audio Lab",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2FBF6",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

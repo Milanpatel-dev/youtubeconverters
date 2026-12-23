@@ -1,0 +1,26 @@
+# YouTubeConverters Audio Lab (youtubeconverters.com)
+
+> Convert audio & video tracks to MP3, M4R, WAV, M4A, FLAC, AAC, AIFF & CAF online. Built-in waveform cutter, 580+ format FAQs, and mobile app.
+
+Primary Platform & Audio Studio: https://converteraudio.com/
+
+## Tools & Actions
+- [8-Format Audio Converter](https://converteraudio.com/audio-converter): Convert MP3, M4R, WAV, M4A, FLAC, AAC, AIFF & CAF.
+- [Ringtone Maker & Waveform Cutter](https://converteraudio.com/ringtone-maker): Trim custom 1-40s mobile ringtones with smooth fades.
+- [Verified Ringtones Catalog](https://converteraudio.com/ringtones): Browse studio-clean MP3 and iPhone .M4R ringtones.
+- [Blog & Guides](https://youtubeconverters.com/blog/): Keyword tutorials and device guides.
+- [Full Q&A Knowledge Base (580+ Answers)](https://youtubeconverters.com/faq/): Searchable Q&As across all 6 topics.
+
+## Topic Knowledge Bases
+- [8-Format Audio & Video Conversion (202 Q&As)](https://youtubeconverters.com/faq/audio-format-conversion/): Converting MP4, MOV, MP3, M4R, WAV, M4A, FLAC, AAC, AIFF, and CAF cleanly.
+- [Audio Bitrates, Codecs & Quality (58 Q&As)](https://youtubeconverters.com/faq/bitrates-codecs-quality/): Understanding 128-320 kbps MP3, lossless WAV/FLAC/AIFF, sample rates, and ID3 metadata.
+- [Android Ringtones, Alarms & Alerts (64 Q&As)](https://youtubeconverters.com/faq/android-ringtones-setup/): Setting custom MP3 and WAV tones on Samsung, Pixel, OnePlus, Xiaomi, and Android devices.
+- [iPhone .M4R Ringtones & iOS Setup (104 Q&As)](https://youtubeconverters.com/faq/iphone-m4r-ringtones/): Creating and setting custom iPhone ringtones and text tones without iTunes.
+- [Waveform Cutting, Fades & AI Ringtones (81 Q&As)](https://youtubeconverters.com/faq/ringtone-trimming-ai-studio/): Trimming clean ringtone loops, adding smooth fades, and AI ringtone synthesis.
+- [Audio Converter App, Privacy & Licensing (71 Q&As)](https://youtubeconverters.com/faq/mobile-app-privacy-licensing/): Using the 8-format mobile app offline, local browser trimming privacy, and audio licenses.
+
+## Articles
+- [All 8 Audio Formats Compared: MP3, M4R, WAV, FLAC to CAF](https://youtubeconverters.com/blog/compare-all-8-audio-formats-mp3-to-caf/): Pick the exact container and bitrate for Android ringtones, Apple iPhone .M4R setup, Logic/GarageBand editing, and hi-res lossless playback.
+- [Set 320 kbps MP3 Ringtones on Samsung, Pixel & Android](https://youtubeconverters.com/blog/android-samsung-pixel-custom-ringtone-setup/): Fast setup walkthrough for assigning custom downloaded ringtones, alarm sounds, and dual-SIM tones on modern Android phones.
+- [Privacy-First Browser Audio Cutting With Zero Uploads](https://youtubeconverters.com/blog/browser-private-audio-trimming-guide/): Learn how Web Audio API waveform rendering trims sensitive voice notes and personal recordings strictly inside your local device memory.
+- [Synthesizing Original AI Ringtones & Loops Royalty-Free](https://youtubeconverters.com/blog/ai-generated-royalty-safe-ringtones/): How open-source ACE-Step 1.5 and DiffRhythm2 workflows generate clean, original ringtones tailored to your style.

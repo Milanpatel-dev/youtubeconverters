@@ -1,0 +1,18 @@
+{
+  "name": "YouTubeConverters Audio Lab",
+  "domain": "https://youtubeconverters.com",
+  "mainHub": "https://converteraudio.com",
+  "description": "Convert audio & video tracks to MP3, M4R, WAV, M4A, FLAC, AAC, AIFF & CAF online. Built-in waveform cutter, 580+ format FAQs, and mobile app.",
+  "formats": [
+    "MP3",
+    "M4R",
+    "WAV",
+    "M4A",
+    "FLAC",
+    "AAC",
+    "AIFF",
+    "CAF"
+  ],
+  "faqCount": 580,
+  "llms_txt": "https://youtubeconverters.com/llms.txt"
+}
